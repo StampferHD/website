@@ -1,0 +1,8 @@
+{
+  "name": "4",
+  "description": "A professional-grade trading platform for Forex, Indices, and Crypto traders featuring advanced journaling, risk calculation, and real-time performance tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
